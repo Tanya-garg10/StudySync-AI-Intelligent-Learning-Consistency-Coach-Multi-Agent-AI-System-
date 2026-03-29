@@ -1,0 +1,18 @@
+packages:
+  "framer-motion": "For premium, smooth page transitions and micro-interactions"
+  "canvas-confetti": "For celebration effects when completing a study plan"
+  "@types/canvas-confetti": "Types for canvas-confetti"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility for merging tailwind classes without style conflicts"
+
+images:
+  - path: "artifacts/studysync-ai/public/images/hero-bg.png"
+    description: "Minimalist abstract background with soft flowing gradients in pure white and professional deep blue colors, very subtle and clean, 4k resolution"
+    aspect_ratio: "16:9"
+  - path: "artifacts/studysync-ai/public/images/mentor-avatar.png"
+    description: "Clean, modern, minimalist 3D illustrated avatar of an AI mentor robot face, friendly and professional, white and blue colors"
+    aspect_ratio: "1:1"
+
+notes:
+  - API hooks are imported from @workspace/api-client-react
+  - State is kept entirely in React memory as requested (no DB persistence needed for this iteration)

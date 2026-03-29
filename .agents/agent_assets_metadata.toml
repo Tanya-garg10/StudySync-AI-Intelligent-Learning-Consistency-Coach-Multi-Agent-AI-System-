@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "7Y4odHPRwWI7Jkl_easWB"
+uri = "file://DEMO_SCRIPT.md"
+type = "text"
+title = "StudySync AI — Demo Script"

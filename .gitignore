@@ -1,0 +1,23 @@
+node_modules/
+dist/
+.env
+*.local
+
+# pnpm
+.pnpm-store/
+
+# build outputs
+artifacts/*/dist/
+artifacts/api-server/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# logs
+*.log
+pnpm-debug.log*
