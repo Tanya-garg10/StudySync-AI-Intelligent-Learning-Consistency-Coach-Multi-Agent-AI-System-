@@ -10,6 +10,9 @@ dist/
 artifacts/*/dist/
 artifacts/api-server/dist/
 
+# replit artifacts
+.replit-artifact/
+
 # OS
 .DS_Store
 Thumbs.db
