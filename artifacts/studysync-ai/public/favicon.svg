@@ -1,3 +1,14 @@
 <svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
-<rect width="180" height="180" rx="36" fill="#FF3C00"/>
+  <!-- Background -->
+  <rect width="180" height="180" rx="36" fill="#2563EB"/>
+
+  <!-- Book shape -->
+  <rect x="38" y="52" width="46" height="76" rx="6" fill="white" opacity="0.95"/>
+  <rect x="96" y="52" width="46" height="76" rx="6" fill="white" opacity="0.80"/>
+  <!-- Spine -->
+  <rect x="82" y="52" width="16" height="76" rx="4" fill="#1D4ED8"/>
+
+  <!-- Sparkle / AI dot top-right -->
+  <circle cx="134" cy="46" r="14" fill="#FBBF24"/>
+  <path d="M134 36 L136 43 L143 43 L137.5 47.5 L139.5 54.5 L134 50 L128.5 54.5 L130.5 47.5 L125 43 L132 43 Z" fill="white"/>
 </svg>
